@@ -133,7 +133,8 @@ public final class RelayClient {
       SSLParameters parameters = tls.getSSLParameters();
       parameters.setEndpointIdentificationAlgorithm("HTTPS");
       try {
-        parameters.setServerNames(java.util.Collections.singletonList(new SNIHostName(HOST)));
+        parameters.setServerNames(
+            java.util.Collections.<javax.net.ssl.SNIServerName>singletonList(new SNIHostName(HOST)));
       } catch (Exception ignored) {
         /* the SNI name is the host itself; the handshake carries it anyway */
       }
