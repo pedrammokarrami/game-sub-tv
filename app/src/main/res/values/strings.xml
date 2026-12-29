@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Game Sub TV</string>
+  <string name="brand">AIGAMERIA · GAME SUB TV</string>
+  <string name="pair_hint">On the phone open Game Sub → Display and type its six-character code here.</string>
+  <string name="code_hint">Code (6 characters)</string>
+  <string name="connect">Connect</string>
+  <string name="recent_title">Recent codes</string>
+  <string name="status_idle">Ready for a code</string>
+  <string name="status_connecting">Connecting…</string>
+  <string name="status_on">Connected</string>
+  <string name="status_retry">Reconnecting…</string>
+  <string name="status_off">Not connected</string>
+  <string name="status_waiting">Connected. Waiting for the first line…</string>
+  <string name="bad_code">That is not one of the six-character codes.</string>
+  <string name="size_down">Size −</string>
+  <string name="size_up">Size +</string>
+  <string name="colour">Colour</string>
+  <string name="background">Background</string>
+  <string name="lines">Lines</string>
+  <string name="speak_on">Speak: on</string>
+  <string name="speak_off">Speak: off</string>
+  <string name="overlay">Over any app</string>
+  <string name="new_code">New code</string>
+  <string name="bg_none">Off</string>
+  <string name="bg_shade">Shade</string>
+  <string name="bg_box">Box</string>
+  <string name="overlay_note">Subtitles stay over the game after this screen closes. Allow drawing over other apps, then come back and press it again.</string>
+  <string name="overlay_channel">Game Sub TV subtitles</string>
+  <string name="overlay_notice">Drawing subtitles over the game · %1$s</string>
+  <string name="overlay_stop">Stop</string>
+  <string name="no_voice">No voice for this language on the TV: subtitles only.</string>
+</resources>

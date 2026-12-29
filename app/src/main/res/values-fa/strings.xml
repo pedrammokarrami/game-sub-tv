@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Game Sub TV</string>
+  <string name="brand">AIGAMERIA · GAME SUB TV</string>
+  <string name="pair_hint">روی گوشی Game Sub → Display را باز کنید و کد شش‌رقمی آن را اینجا وارد کنید.</string>
+  <string name="code_hint">کد (۶ کاراکتر)</string>
+  <string name="connect">اتصال</string>
+  <string name="recent_title">کدهای اخیر</string>
+  <string name="status_idle">آمادهٔ کد</string>
+  <string name="status_connecting">اتصال…</string>
+  <string name="status_on">وصل شد</string>
+  <string name="status_retry">اتصال دوباره…</string>
+  <string name="status_off">وصل نیست</string>
+  <string name="status_waiting">وصل شد. در انتظار اولین خط…</string>
+  <string name="bad_code">این کد شش‌رقمی درست نیست.</string>
+  <string name="size_down">اندازه −</string>
+  <string name="size_up">اندازه +</string>
+  <string name="colour">رنگ</string>
+  <string name="background">پس‌زمینه</string>
+  <string name="lines">خطوط</string>
+  <string name="speak_on">صدا: روشن</string>
+  <string name="speak_off">صدا: خاموش</string>
+  <string name="overlay">روی هر برنامه</string>
+  <string name="new_code">کد جدید</string>
+  <string name="bg_none">خاموش</string>
+  <string name="bg_shade">سایه</string>
+  <string name="bg_box">جعبه</string>
+  <string name="overlay_note">زیرنویس بعد از بستن این صفحه روی بازی می‌ماند. اجازهٔ نمایش روی برنامه‌های دیگر را بدهید، برگردید و دوباره بزنید.</string>
+  <string name="overlay_channel">زیرنویس‌های Game Sub TV</string>
+  <string name="overlay_notice">نمایش زیرنویس روی بازی · %1$s</string>
+  <string name="overlay_stop">توقف</string>
+  <string name="no_voice">برای این زبان روی تلویزیون صدایی نیست: فقط زیرنویس.</string>
+</resources>

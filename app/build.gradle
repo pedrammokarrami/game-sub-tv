@@ -1,0 +1,37 @@
+plugins {
+  id 'com.android.application'
+}
+
+// The separate Google TV app: a subtitle display that joins one Game Sub
+// session code on the AIGAMERIA relay and draws the lines on the TV.
+android {
+  namespace 'app.aigameria.gamesub.tv'
+  compileSdk 34
+
+  defaultConfig {
+    applicationId 'app.aigameria.gamesub.tv'
+    minSdk 26
+    targetSdk 34
+    versionCode 1
+    versionName '1.0'
+  }
+
+  buildTypes {
+    debug {
+      applicationIdSuffix '.debug'
+      versionNameSuffix '-debug'
+    }
+    release {
+      minifyEnabled false
+    }
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+}
+
+dependencies {
+  // Nothing outside the Android framework: the relay client is RFC 6455 over TLS.
+}

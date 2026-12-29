@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="space">#040405</color>
+  <color name="space_deep">#000000</color>
+  <color name="bone">#E9E6DF</color>
+  <color name="silver">#9A9890</color>
+  <color name="ember">#D9232D</color>
+  <color name="mint">#7CFFB2</color>
+</resources>

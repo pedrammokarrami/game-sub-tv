@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google TV home-screen banner (320 × 180): a screen with a subtitle line on it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+  <path
+      android:fillColor="#040405"
+      android:pathData="M0,0h320v180h-320z" />
+
+  <!-- the TV -->
+  <path
+      android:strokeColor="#E9E6DF"
+      android:strokeWidth="3"
+      android:strokeLineJoin="round"
+      android:pathData="M62,34h196a8,8 0 0 1 8,8v92a8,8 0 0 1 -8,8h-196a8,8 0 0 1 -8,-8v-92a8,8 0 0 1 8,-8z" />
+  <path
+      android:strokeColor="#E9E6DF"
+      android:strokeWidth="3"
+      android:strokeLineCap="round"
+      android:pathData="M128,156h64" />
+
+  <!-- the game on it -->
+  <path
+      android:strokeColor="#E9E6DF"
+      android:strokeWidth="1.5"
+      android:strokeAlpha="0.35"
+      android:pathData="M84,62 L118,50 L152,64 L132,92 L96,96 Z" />
+  <path
+      android:strokeColor="#E9E6DF"
+      android:strokeWidth="1.5"
+      android:strokeAlpha="0.25"
+      android:pathData="M118,50 L132,70 L96,74" />
+
+  <!-- the subtitle lines -->
+  <path
+      android:fillColor="#040405"
+      android:fillAlpha="0.85"
+      android:pathData="M78,104h164v26h-164z" />
+  <path
+      android:fillColor="#E9E6DF"
+      android:pathData="M90,110h140v5h-140z" />
+  <path
+      android:fillColor="#D9232D"
+      android:pathData="M90,120h96v5h-96z" />
+</vector>
