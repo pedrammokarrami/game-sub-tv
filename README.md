@@ -34,6 +34,10 @@ Only Android TV devices see it in the launcher (leanback app, banner included,
 no touchscreen required). It uses the Android framework only: no AndroidX, no
 libraries, and the relay client is RFC 6455 over TLS written for this app.
 
+The same APK also installs on an Android phone or tablet: it appears as **Game
+Sub TV** in the app drawer and works as a second screen beside the game (turn
+the phone sideways).
+
 ## Install on Google TV
 
 1. Open the TV's **Downloader** app (AFTVnews) and enter:
